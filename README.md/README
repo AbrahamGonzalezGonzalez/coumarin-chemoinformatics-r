@@ -38,3 +38,8 @@ reports/    -> reports and summaries
 ## Author
 
 Abraham González González
+git init
+git add .
+git commit -m "Initial commit for coumarin R analysis project"
+
+
