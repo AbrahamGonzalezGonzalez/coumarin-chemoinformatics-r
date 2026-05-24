@@ -41,5 +41,18 @@ Abraham González González
 git init
 git add .
 git commit -m "Initial commit for coumarin R analysis project"
+git --version
+git init
+git status
+git add .
+git commit -m "Initial commit for coumarin R analysis project"
+git remote add origin https://github.com/AbrahamGonzalezGonzalez/coumarin-chemoinformatics-r.git
+git branch -M main
+git push -u origin main
 
+git remote add origin https://github.com/AbrahamGonzalezGonzalez/coumarin-chemoinformatics-r.git
+git branch -M main
+git push -u origin main
 
+git remote add origin https://github.com/AbrahamGonzalezGonzalez/coumarin-chemoinformatics-r.git
+git remote add origin https://github.com/AbrahamGonzalezGonzalez/coumarin-chemoinformatics-r.git
