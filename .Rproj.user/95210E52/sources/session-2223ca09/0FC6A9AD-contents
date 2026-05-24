@@ -1,0 +1,20 @@
+# Coumarin Chemoinformatics Analysis in R
+
+This project explores basic chemoinformatic and statistical analyses of coumarin derivatives using R.
+
+## Objectives
+
+- Explore physicochemical properties of coumarins
+- Perform exploratory data analysis (EDA)
+- Visualize molecular descriptors
+- Investigate structure–activity relationships (SAR)
+
+## Tools and Packages
+
+- R
+- tidyverse
+- ggplot2
+- skimr
+- janitor
+
+## Project Structure
